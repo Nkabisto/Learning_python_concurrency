@@ -14,7 +14,7 @@ def main():
     start_time = time.perf_counter()
     download_all_sites(sites)
     duration = time.perf_counter() - start_time
-    print(f"Downloaded{len(sites)} sites in {duration} seconds")
+    print(f"Downloaded {len(sites)} sites in {duration} seconds")
 
 def download_all_sites(sites):
     with ThreadPoolExecutor(max_workers=5) as executor:
